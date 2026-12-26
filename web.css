@@ -2,7 +2,7 @@
 .web{color-scheme:light;scroll-behavior:smooth}
 .web header,.web main,.web footer{max-width:1080px;padding-inline:20px}
 .web header{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}.web header b{font-size:24px}
-.web nav{display:flex;gap:4px 20px}.web nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;text-decoration:none}.web nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.web nav{display:flex;gap:4px 20px}.web nav a{white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;text-decoration:none}.web nav a:hover{text-decoration:underline;text-underline-offset:4px}
 .web main{padding-block:0}
 .web h1{font-size:clamp(40px,7.5vw,68px);font-weight:800;line-height:1;letter-spacing:-.035em;margin:0 0 20px}
 .web h2{font-size:clamp(26px,4vw,36px);font-weight:800;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
@@ -20,7 +20,7 @@
 .tiendas figure{margin:0}.tiendas img{width:min(100%,360px);border-radius:18px;margin:0 auto}.tiendas figcaption{font-size:15px;text-align:center;margin-top:12px}
 .web footer{margin-top:40px;padding-block:20px 32px}
 @media(min-width:800px){.uno{grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:64px;padding:40px 0 88px}.fila{grid-template-columns:1fr 1fr;gap:64px;padding:72px 0}.fila:nth-of-type(odd)>div{order:2}.planes{grid-template-columns:1fr 1fr;padding:72px 0}.tiendas{grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:64px;padding:64px 56px}}
-@media(max-width:360px){.web nav{gap:14px}.web header b{font-size:21px}}
+@media(max-width:360px){.web header{gap:12px}.web header nav{gap:12px}.web header nav a{font-size:14px}.web header b{font-size:19px}}
 @media(prefers-reduced-motion:reduce){.web{scroll-behavior:auto}}
 /* Guías de ideas de regalo */
 .marca{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
