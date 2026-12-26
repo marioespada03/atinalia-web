@@ -1,0 +1,24 @@
+/* Portada de la web. Va después de enlace.css. Siempre en claro, como las capturas. */
+.web{color-scheme:light;scroll-behavior:smooth}
+.web header,.web main,.web footer{max-width:1080px;padding-inline:20px}
+.web header{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}.web header b{font-size:24px}
+.web nav{display:flex;gap:4px 20px}.web nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;text-decoration:none}.web nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.web main{padding-block:0}
+.web h1{font-size:clamp(40px,7.5vw,68px);font-weight:800;line-height:1;letter-spacing:-.035em;margin:0 0 20px}
+.web h2{font-size:clamp(26px,4vw,36px);font-weight:800;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+.web section p{max-width:46ch;font-size:18px;margin:14px 0 0}
+.web a.big{display:inline-flex;align-items:center;justify-content:center;width:auto;padding:0 28px;margin:24px 0 0;text-decoration:none}
+.web .pronto{display:inline-block;background:var(--sur);border-radius:8px;padding:12px 18px;font-weight:600;font-size:16px;margin-top:24px}
+.web img{display:block;height:auto}
+.movil{width:min(100%,290px);border-radius:28px;border:1px solid var(--line);box-shadow:0 12px 36px #0000001f;margin:0 auto}
+.uno,.fila,.tiendas{display:grid;gap:36px;align-items:center}
+.uno{padding:24px 0 56px}.fila{padding:56px 0;border-top:1px solid var(--line)}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:460px;margin:0 auto}.dos .movil{border-radius:20px}.dos .movil+.movil{margin-top:36px}
+.planes{display:grid;gap:16px;padding:56px 0;border-top:1px solid var(--line)}.planes>div{background:var(--sur);border-radius:16px;padding:28px}.planes h2{font-size:24px}
+.web ul{list-style:none;padding:0;margin:16px 0 0}.web li{position:relative;padding:7px 0 7px 28px;font-size:17px}.web li::before{content:"";position:absolute;left:3px;top:14px;width:12px;height:6px;border:solid var(--red);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.tiendas{background:var(--red);color:#fff;border-radius:20px;padding:36px 24px;scroll-margin-top:16px}.tiendas li::before{border-color:#fff}.tiendas a.big,.tiendas a.big:hover{background:#fff;color:#c40017}
+.tiendas figure{margin:0}.tiendas img{width:min(100%,360px);border-radius:18px;margin:0 auto}.tiendas figcaption{font-size:15px;text-align:center;margin-top:12px}
+.web footer{margin-top:40px;padding-block:20px 32px}
+@media(min-width:800px){.uno{grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:64px;padding:40px 0 88px}.fila{grid-template-columns:1fr 1fr;gap:64px;padding:72px 0}.fila:nth-of-type(odd)>div{order:2}.planes{grid-template-columns:1fr 1fr;padding:72px 0}.tiendas{grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:64px;padding:64px 56px}}
+@media(max-width:360px){.web nav{gap:14px}.web header b{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.web{scroll-behavior:auto}}
